@@ -289,8 +289,8 @@ p{ margin:0 0 1em; color:var(--ink-soft); }
   transition:transform .2s ease, box-shadow .2s ease;
 }
 .pkg-card:hover{ transform:translateY(-5px); box-shadow:0 18px 30px -18px rgba(18,61,39,.35); }
-.pkg-media{ position:relative; aspect-ratio:3/4; background:linear-gradient(160deg,var(--leaf),var(--palm)); }
-.pkg-media img{ width:100%; height:100%; object-fit:contain; padding:22px; }
+.pkg-media{ position:relative; aspect-ratio:4/3; background:linear-gradient(160deg,var(--leaf),var(--palm)); overflow:hidden; }
+.pkg-media img{ width:100%; height:100%; object-fit:cover; display:block; padding:0; }
 .pkg-days{
   position:absolute; top:14px; left:14px;
   background:var(--turmeric); color:var(--palm-dark);
